@@ -1,8 +1,9 @@
 # Run nmap command with targets.txt file
 
-import docker
-from pathlib import Path
 import sys
+from pathlib import Path
+
+import docker
 
 target_file = Path(sys.argv[1])
 target_file_full_path = Path.resolve(target_file)
